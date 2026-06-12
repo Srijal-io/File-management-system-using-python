@@ -1,0 +1,21 @@
+2026-06-02 15:51:54,315 - INFO - FileManager initialized. Storage directory: C:\Users\SRIJAL KUMAR\Desktop\os\OS lab\project\storage
+2026-06-02 15:52:34,886 - INFO - File 'shrii.txt' created successfully.
+2026-06-02 15:55:55,557 - INFO - FileManager initialized. Storage directory: C:\Users\SRIJAL KUMAR\Desktop\os\OS lab\project\storage
+2026-06-02 15:55:55,557 - INFO - File 'terminal_test.txt' created successfully.
+2026-06-02 15:56:13,906 - INFO - FileManager initialized. Storage directory: C:\Users\SRIJAL KUMAR\Desktop\os\OS lab\project\storage
+2026-06-02 15:56:13,906 - INFO - File 'terminal_test.txt' read successfully.
+2026-06-02 15:57:03,185 - INFO - FileManager initialized. Storage directory: C:\Users\SRIJAL KUMAR\Desktop\os\OS lab\project\storage
+2026-06-02 15:57:03,185 - INFO - File 'terminal_test.txt' deleted successfully.
+2026-06-02 15:59:46,759 - INFO - FileManager initialized. Storage directory: C:\Users\SRIJAL KUMAR\Desktop\os\OS lab\project\storage
+2026-06-02 16:00:07,458 - INFO - File 'shrii.txt' read successfully.
+2026-06-02 16:00:35,114 - INFO - File 'shrii.txt' updated successfully (overwrote content).
+2026-06-02 16:01:11,798 - INFO - File 'shrii.txt' read successfully.
+2026-06-02 16:01:29,243 - INFO - File 'shrii.txt' updated successfully (overwrote content).
+2026-06-02 16:01:46,622 - INFO - Opened 'shrii.txt' in the default system application.
+2026-06-02 21:52:50,892 - INFO - FileManager initialized. Storage directory: C:\Users\SRIJAL KUMAR\Desktop\os\OS lab\project\storage
+2026-06-02 21:53:15,442 - INFO - File 'shrii.txt' read successfully.
+2026-06-02 21:53:46,665 - INFO - File 'shrii.txt' updated successfully (overwrote content).
+2026-06-02 21:54:02,546 - INFO - Opened 'shrii.txt' in the default system application.
+2026-06-02 21:55:33,081 - INFO - File 'shrii.txt' read successfully.
+2026-06-02 21:56:12,952 - INFO - File 'shrii.txt' updated successfully (overwrote content).
+2026-06-02 21:56:25,290 - INFO - Opened 'shrii.txt' in the default system application.
